@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Entertainment World</title>
+<link rel="stylesheet" href="/css/style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <style>
+        
+    </style>
+<!-- NAVBAR -->
+<div class="navbar-glass">
+
+    <div class="logo">
+        <img src="/images/logo.png" alt="Joyland Logo">
+    </div>
+
+    <div class="nav-links">
+        <a href="/html/index.html">Home</a>
+        <a href="/html/about.html">About</a>
+        <a href="/html/surviece.html">Services</a>
+
+        <!-- Dropdown -->
+        <div class="dropdown">
+            <a href="/html/entertainment.html" class="dropbtn">Entertainment <i class="fa-solid fa-caret-down"></i></a>
+            <div class="dropdown-content">
+            <a href="/html/thrilling rides.html">Thrilling Rides</a>
+            <a href="/html/atraction.html">Atractions</a>
+            <a href="/html/park character.html">Park chracters</a>
+            <a href="/html/water rides.html">Water Rides</a>
+             <a href="/html/kid zone.html">Kids Zone</a>
+            </div>
+        </div>
+
+        <a href="/html/contact.html">Contact</a>
+    </div>
+
+    <div class="hamburger" onclick="toggleMenu()">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+
+</div>
+
+<!-- MOBILE MENU -->
+<div id="mobileMenu" class="mobile-menu">
+    <a href="/html/index.html">Home</a>
+    <a href="/html/about.html">About</a>
+    <a href="/html/surviece.html">Services</a>
+
+    <!-- Mobile Dropdown -->
+    <div class="mobile-dropdown">
+        <a href="/html/entertainment.html" onclick="toggleMobileDropdown()">Entertainment <i class="fa-solid fa-caret-down"></i></a>
+        <div id="mobileDropdownContent" class="mobile-dropdown-content">
+            <a href="/html/thrilling rides.html">Thrilling Rides</a>
+            <a href="/html/atraction.html">Atractions</a>
+            <a href="/html/park character.html">Park chracters</a>
+            <a href="/html/water rides.html">Water Rides</a>
+             <a href="/html/kid zone.html">Kids Zone</a>
+        </div>
+    </div>
+
+    <a href="/html/contact.html">Contact</a>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+    <div class="hero-content">
+        <h1>Entertainment</h1>
+        <p>Experience world-class rides & unforgettable fun.</p>
+    </div>
+</section>
+
+<!-- ZONES -->
+<section class="zones">
+<h2>Entertainment Zones</h2>
+<div class="zone-box">
+    <div class="zone"><h3><a href="/html/thrilling rides.html">Thrill Rides</a></h3><p>High-speed adventures</p></div>
+    <div class="zone"><h3><a href="/html/atraction.html">Atractions</a></h3><p>Arcade & VR fun</p></div>
+    <div class="zone"><h3><a href="/html/kid zone.html">Kids Zone</a></h3><p>Kids & colorful rides</p></div>
+    <div class="zone"><h3><a href="/html/water rides.html">Water Rides</a></h3><p>splash-filled adventures</p></div>
+</div>
+</section>
+
+<!-- GALLERY -->
+<section class="gallery">
+<h2>Our Gallery</h2>
+<div class="gallery-grid">
+    <img src="/images/g1.jpg">
+    <img src="/images/g10.jpg">
+    <img src="/images/g9.jpg">
+    <img src="/images/g3.jpg">
+    <img src="/images/g4.jpg">
+    <img src="/images/g8.jpg">
+    <img src="/images/g13.jpg">
+    <img src="/images/g12.jpg">
+    <img src="/images/g5.jpg">
+</div>
+</section>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox">
+<span onclick="closeLightbox()">×</span>
+<img id="lightboxImg">
+</div>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <div class="footer-container">
+        <!-- About -->
+        <div class="footer-section">
+            <h2>JOYLAND</h2>
+            <p>Where excitement meets unforgettable memories. Join us for rides, splashes and full-day fun!</p>
+            <p>📍 Jinnah Avenue, Gadap Town, Karachi</p>
+            <p>📧 info@joyland.com</p>
+            <p>📞 +92 319 129 651</p>
+
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-whatsapp"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+            </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-section">
+            <h3>Quick Links</h3>
+            <ul>
+                <li><a href="#home">› Home</a></li>
+                <li><a href="#about">› About</a></li>
+                <li><a href="#service">› Services</a></li>
+                <li><a href="#tickets">› Tickets</a></li>
+                <li><a href="#contact">› Contact</a></li>
+            </ul>
+        </div>
+
+        <!-- Opening Hours -->
+        <div class="footer-section">
+            <h3>Opening Hours</h3>
+            <p>Monday - Thursday: 4:00 PM - 2:00 AM</p>
+            <p>Friday - Saturday: 3:00 PM - 3:00 AM</p>
+            <p>Holiday: 12:00 PM - 12:00 AM</p>
+        </div>
+    </div>
+</footer>
+<script>
+const imgs=document.querySelectorAll(".gallery-grid img");
+const lightbox=document.getElementById("lightbox");
+const lightboxImg=document.getElementById("lightboxImg");
+
+imgs.forEach(img=>{
+    img.onclick=()=>{
+        lightbox.style.display="flex";
+        lightboxImg.src=img.src;
+    }
+});
+function closeLightbox(){
+    lightbox.style.display="none";
+}
+</script>
+
+</body>
+</html>

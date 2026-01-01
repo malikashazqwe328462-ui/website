@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Joyland | Tickets & Packages</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="/css/style.css">
+</head>
+
+<body>
+<!-- NAVBAR -->
+<div class="navbar-glass">
+
+    <div class="logo">
+        <img src="/images/logo.png" alt="Joyland Logo">
+    </div>
+
+    <div class="nav-links">
+        <a href="/html/index.html">Home</a>
+        <a href="/html/about.html">About</a>
+        <a href="/html/surviece.html">Services</a>
+
+        <!-- Dropdown -->
+        <div class="dropdown">
+            <a href="/html/entertainment.html" class="dropbtn">Entertainment <i class="fa-solid fa-caret-down"></i></a>
+            <div class="dropdown-content">
+            <a href="/html/thrilling rides.html">Thrilling Rides</a>
+            <a href="/html/atraction.html">Atractions</a>
+            <a href="/html/">Park chracters</a>
+            <a href="/html/water rides.html">Water Rides</a>
+             <a href="/html/kid zone.html">Kids Zone</a>
+            </div>
+        </div>
+
+        <a href="/html/contact.html">Contact</a>
+    </div>
+
+    <div class="hamburger" onclick="toggleMenu()">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+
+</div>
+
+<!-- MOBILE MENU -->
+<div id="mobileMenu" class="mobile-menu">
+    <a href="/html/index.html">Home</a>
+    <a href="/html/about.html">About</a>
+    <a href="/html/surviece.html">Services</a>
+
+    <!-- Mobile Dropdown -->
+    <div class="mobile-dropdown">
+        <a href="/html/entertainment.html" onclick="toggleMobileDropdown()">Entertainment <i class="fa-solid fa-caret-down"></i></a>
+        <div id="mobileDropdownContent" class="mobile-dropdown-content">
+            <a href="/html/thrilling rides.html">Thrilling Rides</a>
+            <a href="/html/atraction.html">Atractions</a>
+            <a href="/html/">Park chracters</a>
+            <a href="/html/water rides.html">Water Rides</a>
+             <a href="/html/kid zone.html">Kids Zone</a>
+        </div>
+    </div>
+
+    <a href="/html/contact.html">Contact</a>
+</div>
+
+
+<!-- HERO -->
+<section class="ticket-hero">
+    <div>
+        <h1>Tickets & Packages</h1>
+        <p>Choose the perfect Joyland experience</p>
+    </div>
+</section>
+
+<!-- PACKAGES -->
+<section class="section">
+<h2>Our Packages</h2>
+<p>Buy tickets online & enjoy unlimited fun</p>
+
+<div class="packages-grid">
+
+<div class="package-card">
+<i class="fas fa-ticket-alt"></i>
+<h3>Single Entry</h3>
+<div class="price">Rs. 1,200</div>
+<ul>
+<li>Park Entry</li>
+<li>Limited Rides</li>
+</ul>
+<div class="btn" onclick="buyNow('Single Entry')">Buy Now</div>
+</div>
+
+<div class="package-card">
+<i class="fas fa-users"></i>
+<h3>Family Package</h3>
+<div class="price">Rs. 4,500</div>
+<ul>
+<li>4 Persons</li>
+<li>Unlimited Rides</li>
+</ul>
+<div class="btn" onclick="buyNow('Family Package')">Buy Now</div>
+</div>
+
+<div class="package-card best">
+<i class="fas fa-crown"></i>
+<h3>VIP Pass</h3>
+<div class="price">Rs. 7,000</div>
+<ul>
+<li>Unlimited Rides</li>
+<li>VIP Lounge</li>
+<li>Fast Track Entry</li>
+</ul>
+<div class="btn" onclick="buyNow('VIP Pass')">Buy Now</div>
+</div>
+
+<div class="package-card">
+<i class="fas fa-child"></i>
+<h3>Kids Special</h3>
+<div class="price">Rs. 900</div>
+<ul>
+<li>Kids Rides</li>
+<li>Safe Fun</li>
+</ul>
+<div class="btn" onclick="buyNow('Kids Special')">Buy Now</div>
+</div>
+
+</div>
+<div class="cta">
+<a href="/html/surviece.html">⬅ Back to Services</a>
+</div>
+</section>
+
+<!-- BUY / PAYMENT MODAL -->
+<div id="paymentModal" class="modal">
+<div class="modal-box">
+<span class="close" onclick="closeModal()">×</span>
+<h2 id="packageName"></h2>
+<input type="text" placeholder="Card / Mobile Wallet">
+<input type="text" placeholder="Amount">
+<div class="btn" onclick="showQR()">Confirm Payment</div>
+
+<div class="qr" id="qrBox" style="display:none">
+<p>🎫 Your Ticket QR Code</p>
+<img src="https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=Joyland-Ticket">
+</div>
+</div>
+</div>
+
+<script>
+function buyNow(name){
+    document.getElementById("packageName").innerText = name;
+    document.getElementById("paymentModal").style.display="flex";
+}
+function closeModal(){
+    document.getElementById("paymentModal").style.display="none";
+    document.getElementById("qrBox").style.display="none";
+}
+function showQR(){
+    document.getElementById("qrBox").style.display="block";
+}
+</script>
+
+</body>
+</html>

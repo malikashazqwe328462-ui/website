@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Joyland Amusement Park</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="/css/style.css">
+
+</head>
+<body>
+
+<!-- NAVBAR -->
+<div class="navbar-glass">
+
+    <div class="logo">
+        <img src="/images/logo.png" alt="Joyland Logo">
+    </div>
+
+    <div class="nav-links">
+        <a href="/html/index.html">Home</a>
+        <a href="/html/about.html">About</a>
+        <a href="/html/surviece.html">Services</a>
+
+        <!-- Dropdown -->
+        <div class="dropdown">
+            <a href="/html/entertainment.html" class="dropbtn">Entertainment <i class="fa-solid fa-caret-down"></i></a>
+            <div class="dropdown-content">
+            <a href="/html/thrilling rides.html">Thrilling Rides</a>
+            <a href="/html/atraction.html">Atractions</a>
+            <a href="/html/">Park chracters</a>
+            <a href="/html/water rides.html">Water Rides</a>
+             <a href="/html/kid zone.html">Kids Zone</a>
+            </div>
+        </div>
+
+        <a href="/html/contact.html">Contact</a>
+    </div>
+
+    <div class="hamburger" onclick="toggleMenu()">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+
+</div>
+
+<!-- MOBILE MENU -->
+<div id="mobileMenu" class="mobile-menu">
+    <a href="/html/index.html">Home</a>
+    <a href="/html/about.html">About</a>
+    <a href="/html/surviece.html">Services</a>
+
+    <!-- Mobile Dropdown -->
+    <div class="mobile-dropdown">
+        <a href="/html/entertainment.html" onclick="toggleMobileDropdown()">Entertainment <i class="fa-solid fa-caret-down"></i></a>
+        <div id="mobileDropdownContent" class="mobile-dropdown-content">
+            <a href="/html/thrilling rides.html">Thrilling Rides</a>
+            <a href="/html/atraction.html">Atractions</a>
+            <a href="/html/">Park chracters</a>
+            <a href="/html/water rides.html">Water Rides</a>
+             <a href="/html/kid zone.html">Kids Zone</a>
+        </div>
+    </div>
+
+    <a href="/html/contact.html">Contact</a>
+</div>
+
+
+<!-- ===== HERO SECTION ===== -->
+<section class="services-hero">
+    <div class="hero-overlay"></div>
+    <div class="services-hero-content">
+        <h1>Our Services</h1>
+        <p>Experience world-class entertainment, thrilling rides, family fun zones & unforgettable memories.</p>
+        <!-- <a href="#services" class="hero-btn">Explore Services</a> -->
+    </div>
+</section>
+
+<!-- ===== HEADER ===== -->
+<div class="services-header" id="services">
+    <h1>Our Services</h1>
+    <p>Explore thrilling rides, family fun, kids zones, water rides, food courts, and exclusive events.</p>
+</div>
+
+<!-- ===== SERVICES GRID ===== -->
+<div class="services-grid">
+    <div class="service-card">
+        <i class="fas fa-roller-coaster"></i>
+        <h3><a href="/html/thrilling rides.html">Thrilling Rides</a></h3>
+        <p>Experience adrenaline-pumping rides for all ages – from roller coasters to Ferris wheels.</p>
+    </div>
+
+    <div class="service-card">
+        <i class="hamburger"></i>
+        <h3><a href="/html/food.html">Food Court</a></h3>
+        <p>Delicious food and snacks to keep you energized during your adventures at the park.</p>
+    </div>
+
+    <div class="service-card">
+        <i class=""></i>
+        <h3><a href="/html/Tickets&Packages.html">Tickets & Packages</a></h3>
+        <p>Flexible packages and passes for individuals, families, and VIP experiences.</p>
+    </div>
+
+    <div class="service-card">
+        <i class=""></i>
+        <h3><a href="/html/water rides.html">Water Rides</a></h3>
+        <p>Cool down with our exciting water rides and splash zones for the entire family.</p>
+    </div>
+
+    <div class="service-card">
+        <i class=""></i>
+        <h3><a href="/html/souvenir shop.html">Souvenir Shop</a></h3>
+        <p>Take home a piece of Joyland with exclusive souvenirs and merchandise.</p>
+    </div>
+
+    <div class="service-card">
+        <i class=""></i>
+        <h3><a href="/html/kid zone.html">Kids Zone</a></h3>
+        <p>Fun and safe play areas for young children with rides and interactive games.</p>
+    </div>
+</div>
+
+<!-- ===== SECTIONS ===== -->
+<!-- <section id="thrilling-rides" class="section">
+    <h2>Thrilling Rides</h2>
+    <p>High-speed roller coasters, drop towers, and extreme adventures for thrill-seekers.</p>
+</section>
+
+<section id="food-court" class="section">
+    <h2>Food Court</h2>
+    <p>Wide variety of delicious food and snacks to refuel your energy during your park visit.</p>
+</section>
+
+<section id="tickets" class="section">
+    <h2>Tickets & Packages</h2>
+    <p>Flexible packages and passes available for individuals, families, and VIP experiences.</p>
+</section>
+
+<section id="water-rides" class="section">
+    <h2>Water Rides</h2>
+    <p>Exciting splash rides and water adventures for the whole family to enjoy.</p>
+</section>
+
+<section id="souvenir" class="section">
+    <h2>Souvenir Shop</h2>
+    <p>Exclusive merchandise and souvenirs to take a piece of Joyland home.</p>
+</section>
+
+<section id="kids-zone" class="section">
+    <h2>Kids Zone</h2>
+    <p>Safe and interactive play areas for young children with rides and games.</p>
+</section> -->
+<!-- FOOTER -->
+<footer class="footer">
+    <div class="footer-container">
+        <!-- About -->
+        <div class="footer-section">
+            <h2>JOYLAND</h2>
+            <p>Where excitement meets unforgettable memories. Join us for rides, splashes and full-day fun!</p>
+            <p>📍 Jinnah Avenue, Gadap Town, Karachi</p>
+            <p>📧 info@joyland.com</p>
+            <p>📞 +92 319 129 651</p>
+
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-whatsapp"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+            </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-section">
+            <h3>Quick Links</h3>
+            <ul>
+                <li><a href="#home">› Home</a></li>
+                <li><a href="#about">› About</a></li>
+                <li><a href="#service">› Services</a></li>
+                <li><a href="#tickets">› Tickets</a></li>
+                <li><a href="#contact">› Contact</a></li>
+            </ul>
+        </div>
+
+        <!-- Opening Hours -->
+        <div class="footer-section">
+            <h3>Opening Hours</h3>
+            <p>Monday - Thursday: 4:00 PM - 2:00 AM</p>
+            <p>Friday - Saturday: 3:00 PM - 3:00 AM</p>
+            <p>Holiday: 12:00 PM - 12:00 AM</p>
+        </div>
+    </div>
+</footer>
+</body>
+</html>
+
+<script>
+function toggleMenu(){
+    const menu = document.getElementById("mobileMenu");
+    menu.style.right = menu.style.right === "0%" ? "-100%" : "0%";
+}
+
+function toggleMobileDropdown(){
+    const dropdown = document.getElementById("mobileDropdownContent");
+    dropdown.style.display = dropdown.style.display === "flex" ? "none" : "flex";
+}
+</script>
+
+</body>
+</html>

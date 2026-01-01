@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Joyland - Our Services</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<!-- NAVBAR -->
+<div class="navbar-glass">
+
+    <div class="logo">
+        <img src="/images/logo.png" alt="Joyland Logo">
+    </div>
+
+    <div class="nav-links">
+        <a href="/html/index.html">Home</a>
+        <a href="/html/about.html">About</a>
+        <a href="/html/surviece.html">Services</a>
+
+        <!-- Dropdown -->
+        <div class="dropdown">
+            <a href="/html/entertainment.html" class="dropbtn">Entertainment <i class="fa-solid fa-caret-down"></i></a>
+            <div class="dropdown-content">
+            <a href="/html/thrilling rides.html">Thrilling Rides</a>
+            <a href="/html/atraction.html">Atractions</a>
+            <a href="/html/">Park chracters</a>
+            <a href="/html/water rides.html">Water Rides</a>
+             <a href="/html/kid zone.html">Kids Zone</a>
+            </div>
+        </div>
+
+        <a href="/html/contact.html">Contact</a>
+    </div>
+
+    <div class="hamburger" onclick="toggleMenu()">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+
+</div>
+
+<!-- MOBILE MENU -->
+<div id="mobileMenu" class="mobile-menu">
+    <a href="/html/index.html">Home</a>
+    <a href="/html/about.html">About</a>
+    <a href="/html/surviece.html">Services</a>
+
+    <!-- Mobile Dropdown -->
+    <div class="mobile-dropdown">
+        <a href="/html/entertainment.html" onclick="toggleMobileDropdown()">Entertainment <i class="fa-solid fa-caret-down"></i></a>
+        <div id="mobileDropdownContent" class="mobile-dropdown-content">
+            <a href="/html/thrilling rides.html">Thrilling Rides</a>
+            <a href="/html/atraction.html">Atractions</a>
+            <a href="/html/">Park chracters</a>
+            <a href="/html/water rides.html">Water Rides</a>
+             <a href="/html/kid zone.html">Kids Zone</a>
+        </div>
+    </div>
+
+    <a href="/html/contact.html">Contact</a>
+</div>
+
+
+<!-- HERO -->
+<section class="food-hero">
+    <div>
+        <h1>Thrilling-Rides</h1>
+        <p>“Get ready for high-speed twists, breathtaking drops, and unforgettable excitement”</p>
+    </div>
+</section>
+
+    <section class="thrill-section" id="thrilling-rides">
+
+    <h2 class="thrill-title">Our Thrilling Rides</h2>
+    <p class="thrill-subtitle">Our thrilling rides offer high-energy excitement with breathtaking speed and twists. Designed for adventure lovers, each ride guarantees fun, adrenaline, and unforgettable moments for everyone</p>
+
+    <div class="slider-wrapper">
+        <button class="arrow left" onclick="prevSlide()">❮</button>
+
+        <div class="slider" id="slider">
+
+            <div class="thrill-card"
+                 data-title="Roller Coaster"
+                 data-desc="High-speed twists, loops and adrenaline rush."
+                 data-age="12+"
+                 data-height="140cm+">
+                <img src="/images/rular coster.jpg">
+                <div class="badges"><span>12+</span><span>140cm+</span></div>
+                <h3>Roller Coaster</h3>
+            </div>
+
+            <div class="thrill-card"
+                 data-title="Drop Tower"
+                 data-desc="Extreme free-fall from massive heights."
+                 data-age="10+"
+                 data-height="130cm+">
+                <img src="/images/drop.jpg">
+                <div class="badges"><span>10+</span><span>130cm+</span></div>
+                <h3>Drop Tower</h3>
+            </div>
+
+            <div class="thrill-card"
+                 data-title="Giant Swing"
+                 data-desc="Massive swing with sky-high thrill."
+                 data-age="8+"
+                 data-height="120cm+">
+                <img src="/images/gaint.jpg">
+                <div class="badges"><span>8+</span><span>120cm+</span></div>
+                <h3>Giant Swing</h3>
+            </div>
+
+            
+            <div class="thrill-card"
+                 data-title="Giant Swing"
+                 data-desc="Massive swing with sky-high thrill."
+                 data-age="8+"
+                 data-height="120cm+">
+                <img src="/images/b-c.jpg">
+                <div class="badges"><span></span><span></span></div>
+                <h3>Bumper Cars</h3>
+            </div>
+            <div class="thrill-card"
+                 data-title="Giant Swing"
+                 data-desc="Massive swing with sky-high thrill."
+                 data-age="8+"
+                 data-height="120cm+">
+                <img src="/images/screamer.jpg">
+                <div class="badges"><span>12+</span><span>140cm+</span></div>
+                <h3>Screamer</h3>
+            </div>
+            <div class="thrill-card"
+                 data-title="Giant Swing"
+                 data-desc="Massive swing with sky-high thrill."
+                 data-age="8+"
+                 data-height="120cm+">
+                <img src="/images/cup.jpg">
+                <div class="badges"><span></span><span></span></div>
+                <h3>Spinning Teacups</h3>
+            </div>
+            <div class="thrill-card"
+                 data-title="Giant Swing"
+                 data-desc="Massive swing with sky-high thrill."
+                 data-age="8+"
+                 data-height="120cm+">
+                <img src="/images/p-s.jpg">
+                <div class="badges"><span>8+</span><span>120cm+</span></div>
+                <h3>Pirate Ship</h3>
+            </div>
+
+        </div>
+
+        <button class="arrow left" onclick="nextSlide()">❮</button>
+    <button class="arrow right" onclick="nextSlide()">❯</button>
+    </div>
+
+    <div class="cta">
+<a href="/html/surviece.html">⬅ Back to Services</a>
+</div>
+</section>
+
+<!-- MODAL -->
+<div class="ride-modal" id="rideModal">
+    <div class="modal-box">
+        <span class="close" onclick="closeModal()">×</span>
+        <h2 id="mTitle"></h2>
+        <p id="mDesc"></p>
+        <p><strong>Age:</strong> <span id="mAge"></span></p>
+        <p><strong>Height:</strong> <span id="mHeight"></span></p>
+    </div>
+</div>
+
+<script>
+let index = 0;
+const slider = document.getElementById("slider");
+const cards = document.querySelectorAll(".thrill-card");
+
+function updateSlide() {
+    slider.style.transform = `translateX(-${index * 305}px)`;
+}
+
+function nextSlide() {
+    index = (index + 1) % cards.length;
+    updateSlide();
+}
+
+function prevSlide() {
+    index = (index - 1 + cards.length) % cards.length;
+    updateSlide();
+}
+
+let auto = setInterval(nextSlide, 3000);
+
+slider.addEventListener("mouseenter", () => clearInterval(auto));
+slider.addEventListener("mouseleave", () => auto = setInterval(nextSlide, 3000));
+
+cards.forEach(card => {
+    card.onclick = () => {
+        document.getElementById("rideModal").style.display = "flex";
+        mTitle.innerText = card.dataset.title;
+        mDesc.innerText = card.dataset.desc;
+        mAge.innerText = card.dataset.age;
+        mHeight.innerText = card.dataset.height;
+    };
+});
+
+function closeModal() {
+    document.getElementById("rideModal").style.display = "none";
+}
+</script>
+
+
+</body>
+</html>

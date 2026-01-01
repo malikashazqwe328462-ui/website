@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Joyland | Food Court</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="/css/style.css">
+</head>
+
+<body>
+<!-- NAVBAR -->
+<div class="navbar-glass">
+
+    <div class="logo">
+        <img src="/images/logo.png" alt="Joyland Logo">
+    </div>
+
+    <div class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="/html/surviece.html">Services</a>
+
+        <!-- Dropdown -->
+        <div class="dropdown">
+            <a href="#entertainment" class="dropbtn">Entertainment <i class="fa-solid fa-caret-down"></i></a>
+            <div class="dropdown-content">
+                <a href="#games">Games</a>
+                <a href="#rides">Rides</a>
+                <a href="#shows">Shows</a>
+            </div>
+        </div>
+
+        <a href="#contact">Contact</a>
+    </div>
+
+    <div class="hamburger" onclick="toggleMenu()">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+
+</div>
+
+<!-- MOBILE MENU -->
+<div id="mobileMenu" class="mobile-menu">
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#service">Services</a>
+
+    <!-- Mobile Dropdown -->
+    <div class="mobile-dropdown">
+        <a href="#entertainment" onclick="toggleMobileDropdown()">Entertainment <i class="fa-solid fa-caret-down"></i></a>
+        <div id="mobileDropdownContent" class="mobile-dropdown-content">
+            <a href="#games">Games</a>
+            <a href="#rides">Rides</a>
+            <a href="#shows">Shows</a>
+        </div>
+    </div>
+
+    <a href="#contact">Contact</a>
+</div>
+
+
+<!-- HERO -->
+<section class="food-hero">
+    <div>
+        <h1>Food Court</h1>
+        <p>Delicious meals & refreshing drinks at Joyland</p>
+    </div>
+</section>
+
+<!-- CONTENT -->
+<section class="section">
+<h2>Our Food Experience</h2>
+<p>Enjoy burgers, pizzas, snacks, desserts and desi food while having fun at Joyland.
+Click any item to see details.</p>
+
+<div class="food-grid">
+
+<div class="food-card" onclick="openFoodModal('Burgers & Fries','Juicy burgers with crispy fries','Beef & chicken burgers, cheese & sauces','/images/B&F.jpg')">
+<img src="/images/B&F.jpg">
+<h3>Burgers & Fries</h3>
+<p>Juicy burgers with crispy fries.</p>
+</div>
+
+<div class="food-card" onclick="openFoodModal('Pizza Corner','Cheesy pizzas','Chicken tikka, pepperoni & veggie pizzas','/images/pizza.jpg')">
+<img src="/images/pizza.jpg">
+<h3>Pizza</h3>
+<p>Cheesy pizzas with toppings.</p>
+</div>
+
+<div class="food-card" onclick="openFoodModal('Snacks','Quick bites','Popcorn, nuggets & hot dogs','/images/snacks.jpg')">
+<img src="/images/Snacks.jpg">
+<h3>Snacks</h3>
+<p>Popcorn, nuggets & bites.</p>
+</div>
+
+<div class="food-card" onclick="openFoodModal('Cold Drinks','Refreshing drinks','Soft drinks, juices & shakes','/images/cold.jpg')">
+<img src="/images/cold.jpg">
+<h3>Cold Drinks</h3>
+<p>Fresh juices & beverages.</p>
+</div>
+
+<div class="food-card" onclick="openFoodModal('Desserts','Sweet treats','Ice creams, cakes & brownies','/images/desserts.jpg')">
+<img src="/images/desserts.jpg">
+<h3>Desserts</h3>
+<p>Sweet treats for everyone.</p>
+</div>
+
+<div class="food-card" onclick="openFoodModal('Traditional Food','Desi flavors','Biryani, karahi & BBQ','/images/traditional food.jpg')">
+<img src="/images/traditional food.jpg">
+<h3>Traditional Food</h3>
+<p>Local desi food options.</p>
+</div>
+
+</div>
+
+<div class="cta">
+<a href="/html/surviece.html">⬅ Back to Services</a>
+</div>
+</section>
+
+<!-- MODAL -->
+<div id="foodModal" class="food-modal">
+<div class="food-modal-box">
+<span class="close" onclick="closeFoodModal()">×</span>
+<img id="modalImg">
+<h2 id="modalTitle"></h2>
+<p id="modalDesc"></p>
+<p id="modalExtra"></p>
+</div>
+</div>
+
+<script>
+function openFoodModal(title,desc,extra,img){
+    modalTitle.innerText=title;
+    modalDesc.innerText=desc;
+    modalExtra.innerText=extra;
+    modalImg.src=img;
+    foodModal.style.display="flex";
+}
+function closeFoodModal(){
+    foodModal.style.display="none";
+}
+</script>
+
+</body>
+</html>

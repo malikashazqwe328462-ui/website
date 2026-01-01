@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Joyland | Souvenir Shop</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<!-- NAVBAR -->
+<div class="navbar-glass">
+
+    <div class="logo">
+        <img src="/images/logo.png" alt="Joyland Logo">
+    </div>
+
+    <div class="nav-links">
+        <a href="/html/index.html">Home</a>
+        <a href="/html/about.html">About</a>
+        <a href="/html/surviece.html">Services</a>
+
+        <!-- Dropdown -->
+        <div class="dropdown">
+            <a href="/html/entertainment.html" class="dropbtn">Entertainment <i class="fa-solid fa-caret-down"></i></a>
+            <div class="dropdown-content">
+            <a href="/html/thrilling rides.html">Thrilling Rides</a>
+            <a href="/html/atraction.html">Atractions</a>
+            <a href="/html/">Park chracters</a>
+            <a href="/html/water rides.html">Water Rides</a>
+             <a href="/html/kid zone.html">Kids Zone</a>
+            </div>
+        </div>
+
+        <a href="/html/contact.html">Contact</a>
+    </div>
+
+    <div class="hamburger" onclick="toggleMenu()">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+
+</div>
+
+<!-- MOBILE MENU -->
+<div id="mobileMenu" class="mobile-menu">
+    <a href="/html/index.html">Home</a>
+    <a href="/html/about.html">About</a>
+    <a href="/html/surviece.html">Services</a>
+
+    <!-- Mobile Dropdown -->
+    <div class="mobile-dropdown">
+        <a href="/html/entertainment.html" onclick="toggleMobileDropdown()">Entertainment <i class="fa-solid fa-caret-down"></i></a>
+        <div id="mobileDropdownContent" class="mobile-dropdown-content">
+            <a href="/html/thrilling rides.html">Thrilling Rides</a>
+            <a href="/html/atraction.html">Atractions</a>
+            <a href="/html/">Park chracters</a>
+            <a href="/html/water rides.html">Water Rides</a>
+             <a href="/html/kid zone.html">Kids Zone</a>
+        </div>
+    </div>
+
+    <a href="/html/contact.html">Contact</a>
+</div>
+
+
+<!-- ===== HERO ===== -->
+<section class="shop-hero">
+    <div>
+        <h1>Souvenir Shop</h1>
+        <p>Take Home Memories From Joyland</p>
+    </div>
+</section>
+
+<!-- ===== ABOUT ===== -->
+<section class="section">
+<h2>Memorable Gifts</h2>
+<p>
+Our Souvenir Shop offers exclusive Joyland merchandise,
+perfect to remember your fun-filled day.
+From toys to apparel, we have something for everyone.
+</p>
+
+<!-- ===== PRODUCTS ===== -->
+<div class="shop-grid">
+
+<div class="shop-card">
+<img src="/images/t shirt.jpg">
+<div class="shop-content">
+<h3>Joyland T-Shirts</h3>
+<p>Comfortable & stylish souvenir t-shirts.</p>
+<div class="price">Rs. 1,500</div>
+<span class="badge popular">Popular</span>
+</div>
+</div>
+
+<div class="shop-card">
+<img src="/images/mugs1.jpg">
+<div class="shop-content">
+<h3>Souvenir Mugs</h3>
+<p>Printed mugs to remember your visit.</p>
+<div class="price">Rs. 800</div>
+</div>
+</div>
+
+<div class="shop-card">
+<img src="/images/key.jpg">
+<div class="shop-content">
+<h3>Keychains</h3>
+<p>Colorful keychains for kids & adults.</p>
+<div class="price">Rs. 300</div>
+<span class="badge limited">Limited</span>
+</div>
+</div>
+
+<div class="shop-card">
+<img src="/images/Toys & Plushies.jpg">
+<div class="shop-content">
+<h3>Toys & Plushies</h3>
+<p>Soft toys and fun collectibles.</p>
+<div class="price">Rs. 2,000</div>
+</div>
+</div>
+
+<div class="shop-card">
+<img src="/images/Caps & Hats.jpg">
+<div class="shop-content">
+<h3>Caps & Hats</h3>
+<p>Stylish caps for all ages.</p>
+<div class="price">Rs. 900</div>
+</div>
+</div>
+
+<div class="shop-card">
+<img src="/images/Gift Bags.jpg">
+<div class="shop-content">
+<h3>Gift Bags</h3>
+<p>Perfect packaging for your souvenirs.</p>
+<div class="price">Rs. 700</div>
+</div>
+</div>
+
+</div>
+
+<!-- CTA -->
+<div class="cta">
+<a href="/html/surviece.html">⬅ Back to Services</a>
+</div>
+
+</section>
+
+</body>
+</html>
